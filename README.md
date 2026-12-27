@@ -28,5 +28,3 @@ If you are a developer or copyright holder and would like to request attribution
 [**techbygage@gmail.com**](mailto\:techbygage@gmail.com)
 
 All legitimate takedown requests and concerns will be reviewed.
-
-Thank you for your patience and support!
