@@ -1,10 +1,3 @@
-### Sources & Credits
-
-Most tweaks featured in this project are sourced from:
-
-- [Internet Archive (archive.org)](https://archive.org/)
-- [iOS Repo Updates](https://www.ios-repo-updates.com/)
-
 ### About This Project
 
 This project aims to preserve and make discontinued, unavailable, or hard-to-find iOS tweaks easier to discover and access.
@@ -20,6 +13,13 @@ This project does **not** host or distribute paid tweaks, pirated content, or un
 The goal is to provide easier access to discontinued and hard-to-find tweaks, not to distribute paid software without authorization.
 
 Please note that discontinued or unavailable tweaks may still be protected by copyright. Redistribution is subject to the original creators' licenses and permissions.
+
+### Sources & Credits
+
+Most tweaks featured in this project are sourced from:
+
+- [Internet Archive (archive.org)](https://archive.org/)
+- [iOS Repo Updates](https://www.ios-repo-updates.com/)
 
 ### Support & Takedown Requests
 
