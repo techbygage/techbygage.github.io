@@ -40,4 +40,35 @@ p { color:#a9b4cc; margin:0 0 28px; }
     }
   }
   function shoot() {
-    shots.push({ x: Math.random() * w
+    shots.push({ x: Math.random() * w * 0.7, y: Math.random() * h * 0.6, v: 6 + Math.random() * 5, life: 1 });
+  }
+  function tick() {
+    var s, j, keep = [];
+    x.clearRect(0, 0, w, h);
+    x.fillStyle = "#cdd9ff";
+    for (i = 0; i < stars.length; i++) {
+      x.fillRect(stars[i][0], stars[i][1], stars[i][2], stars[i][2]);
+    }
+    if (Math.random() < 0.06) { shoot(); }
+    for (i = 0; i < shots.length; i++) {
+      s = shots[i];
+      s.x += s.v; s.y += s.v / 2; s.life -= 0.015;
+      for (j = 0; j < 10; j++) {
+        x.strokeStyle = "rgba(255,255,255," + (s.life * (1 - j / 10)).toFixed(2) + ")";
+        x.lineWidth = 2;
+        x.beginPath();
+        x.moveTo(s.x - s.v * j * 1.4, s.y - s.v * j * 0.7);
+        x.lineTo(s.x - s.v * (j + 1) * 1.4, s.y - s.v * (j + 1) * 0.7);
+        x.stroke();
+      }
+      if (s.life > 0) { keep.push(s); }
+    }
+    shots = keep;
+  }
+  window.onresize = resize;
+  resize(); shoot();
+  setInterval(tick, 33);
+}());
+</script>
+</body>
+</html>
